@@ -1,0 +1,5 @@
+name: "active-learning"
+title: "Active Learning"
+description: "主动学习流程：任务真正卡住、同一步骤第二次失败、结果与要求不符、出现异常信号，或准备降低标准、换方案、说做不到时使用。先查记忆和已有技能，再查官方文档与外部来源（最多两轮）；验收后沉淀进现有记忆结构，失效条目按硬/软信号分档处置。普通澄清、登录/授权/付款等需用户本人处理的事项不触发。"
+category: "Work and knowledge"
+include_in_prompt: false
